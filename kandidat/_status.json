@@ -1,18 +1,18 @@
 {
   "equran": {
-    "surat": 41
+    "surat": 45
   },
   "hadis": {
-    "bukhari": 23,
-    "muslim": 8,
-    "abudawud": 34,
-    "tirmidhi": 22,
-    "nasai": 18,
-    "ibnmajah": 9,
-    "malik": 59
+    "bukhari": 25,
+    "muslim": 10,
+    "abudawud": 36,
+    "tirmidhi": 24,
+    "nasai": 20,
+    "ibnmajah": 11,
+    "malik": 0
   },
   "wikiquote": {
-    "lanjut": "Michael_H._Hart"
+    "lanjut": "Minnie_Riperton"
   },
-  "terakhir": "2026-12-02"
+  "terakhir": "2026-12-04"
 }
