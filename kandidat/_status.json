@@ -1,18 +1,18 @@
 {
   "equran": {
-    "surat": 93
+    "surat": 97
   },
   "hadis": {
-    "bukhari": 49,
-    "muslim": 34,
-    "abudawud": 17,
-    "tirmidhi": 48,
-    "nasai": 44,
-    "ibnmajah": 35,
-    "malik": 24
+    "bukhari": 51,
+    "muslim": 36,
+    "abudawud": 19,
+    "tirmidhi": 1,
+    "nasai": 46,
+    "ibnmajah": 0,
+    "malik": 26
   },
   "wikiquote": {
-    "lanjut": "Pangku_(film)"
+    "lanjut": "Paul_Scholes"
   },
-  "terakhir": "2026-12-16"
+  "terakhir": "2026-12-17"
 }
