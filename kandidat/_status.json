@@ -1,18 +1,18 @@
 {
   "equran": {
-    "surat": 105
+    "surat": 109
   },
   "hadis": {
-    "bukhari": 55,
-    "muslim": 40,
-    "abudawud": 23,
-    "tirmidhi": 5,
-    "nasai": 50,
-    "ibnmajah": 4,
-    "malik": 30
+    "bukhari": 57,
+    "muslim": 42,
+    "abudawud": 25,
+    "tirmidhi": 7,
+    "nasai": 1,
+    "ibnmajah": 6,
+    "malik": 32
   },
   "wikiquote": {
-    "lanjut": "Pepatah_Rusia"
+    "lanjut": "Peribahasa_Banjar_T"
   },
-  "terakhir": "2026-12-19"
+  "terakhir": "2026-12-20"
 }
