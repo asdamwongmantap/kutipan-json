@@ -1,18 +1,18 @@
 {
   "equran": {
-    "surat": 109
+    "surat": 113
   },
   "hadis": {
-    "bukhari": 57,
-    "muslim": 42,
-    "abudawud": 25,
-    "tirmidhi": 7,
-    "nasai": 1,
-    "ibnmajah": 6,
-    "malik": 32
+    "bukhari": 59,
+    "muslim": 44,
+    "abudawud": 27,
+    "tirmidhi": 9,
+    "nasai": 3,
+    "ibnmajah": 8,
+    "malik": 34
   },
   "wikiquote": {
-    "lanjut": "Peribahasa_Banjar_T"
+    "lanjut": "Peribahasa_Indonesia_C"
   },
-  "terakhir": "2026-12-20"
+  "terakhir": "2026-12-21"
 }
