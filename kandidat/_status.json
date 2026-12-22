@@ -1,18 +1,18 @@
 {
   "equran": {
-    "surat": 3
+    "surat": 7
   },
   "hadis": {
-    "bukhari": 61,
-    "muslim": 46,
-    "abudawud": 29,
-    "tirmidhi": 11,
-    "nasai": 5,
-    "ibnmajah": 10,
-    "malik": 36
+    "bukhari": 63,
+    "muslim": 48,
+    "abudawud": 31,
+    "tirmidhi": 13,
+    "nasai": 7,
+    "ibnmajah": 12,
+    "malik": 38
   },
   "wikiquote": {
-    "lanjut": "Peribahasa_Kaili"
+    "lanjut": "Perilaku_buruk"
   },
-  "terakhir": "2026-12-22"
+  "terakhir": "2026-12-23"
 }
