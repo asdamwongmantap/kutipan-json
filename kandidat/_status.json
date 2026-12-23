@@ -1,18 +1,18 @@
 {
   "equran": {
-    "surat": 7
+    "surat": 11
   },
   "hadis": {
-    "bukhari": 63,
-    "muslim": 48,
-    "abudawud": 31,
-    "tirmidhi": 13,
-    "nasai": 7,
-    "ibnmajah": 12,
-    "malik": 38
+    "bukhari": 65,
+    "muslim": 50,
+    "abudawud": 33,
+    "tirmidhi": 15,
+    "nasai": 9,
+    "ibnmajah": 14,
+    "malik": 40
   },
   "wikiquote": {
-    "lanjut": "Perilaku_buruk"
+    "lanjut": "Phyllis_Diller"
   },
-  "terakhir": "2026-12-23"
+  "terakhir": "2026-12-24"
 }
