@@ -1,18 +1,18 @@
 {
   "equran": {
-    "surat": 11
+    "surat": 15
   },
   "hadis": {
-    "bukhari": 65,
-    "muslim": 50,
-    "abudawud": 33,
-    "tirmidhi": 15,
-    "nasai": 9,
-    "ibnmajah": 14,
-    "malik": 40
+    "bukhari": 67,
+    "muslim": 52,
+    "abudawud": 35,
+    "tirmidhi": 17,
+    "nasai": 11,
+    "ibnmajah": 16,
+    "malik": 42
   },
   "wikiquote": {
-    "lanjut": "Phyllis_Diller"
+    "lanjut": "Poppy_Mercury"
   },
-  "terakhir": "2026-12-24"
+  "terakhir": "2026-12-25"
 }
