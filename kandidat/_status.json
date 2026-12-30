@@ -1,18 +1,18 @@
 {
   "equran": {
-    "surat": 31
+    "surat": 35
   },
   "hadis": {
-    "bukhari": 73,
-    "muslim": 2,
-    "abudawud": 41,
-    "tirmidhi": 23,
-    "nasai": 17,
-    "ibnmajah": 22,
-    "malik": 48
+    "bukhari": 75,
+    "muslim": 4,
+    "abudawud": 0,
+    "tirmidhi": 25,
+    "nasai": 19,
+    "ibnmajah": 24,
+    "malik": 50
   },
   "wikiquote": {
-    "lanjut": "Ratu_Felisha"
+    "lanjut": "Rhaenys_Targaryen"
   },
-  "terakhir": "2026-12-29"
+  "terakhir": "2026-12-30"
 }
